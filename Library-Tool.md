@@ -1,4 +1,4 @@
-# brief
+# Brief
 The Library tool was originally designed to keep track of the books found within the Library chapter of the base game. Since some updates have passed when the tool was originally made, the devs have added the ability to track of them in-game at the top just below the gold, ore, and keys. This tool is now left as a reminder of what each of the colors are to assist with in-game understanding of which one is which.
 
 # Features
